@@ -1,13 +1,11 @@
-## Usage-Manual
-
-### Automatic Footystats CSV File Download
+# Automatic Footystats CSV File Download
 
 Footystats provides besides the MatchStats CSV Files a lot ofher files with useful soccer stats. For example League, Team and Player CSV Files. The
 MatchStats CSV can easily downloaded by Footystats-Tools cause the URL is build upon a unix timestamp, sadly that is not the case for the other files,
 these have URLs with a non-predictable identifier, we have to do some manual work so automatic download is possible. If you only want the MatchStats
 just save your footystats credentials in footystats-tools via web-gui.
 
-#### Download Times
+## Download Times
 
 MatchStats CSV Files are downloaded at 00.00 and 12.00. All other files are downloaded only if configured in the download csv file (s. next section)
 and if when footystats-tools does match prediction. E.g. match prediction is calculated for a german Bundesliga match, then footystats-tools checks if

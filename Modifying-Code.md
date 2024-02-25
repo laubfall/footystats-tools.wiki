@@ -1,6 +1,3 @@
-# Modifying Code
-This page describes everything related to code changes made to footystats-tools-backend and -frontend.
-
 ## Changing Rest-API
 
 Changing the Rest Controller means that these changes need to be made inside the frontend code (footystats-tools-frontend) as well. Building the

@@ -23,6 +23,8 @@ Next step is starting backend and frontend. This is fairly simple, create a run 
 IDE) and start these. For the backend application make sure to activate the Spring Profile 'dev'.
 
 # Modifying Code
+Before start making changes to the code base please read the following guidelines and best practices.
+
 ## Changing Rest-API
 
 Changing the Rest Controller means that these changes need to be made inside the frontend code (footystats-tools-frontend) as well. Building the

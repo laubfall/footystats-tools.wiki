@@ -24,11 +24,14 @@ Next step is starting backend and frontend. This is fairly simple, create a run 
 If you start the application for the first time you have to install all NPM Dependencies for the frontend. Change dir to footystats-tools-frontend and execute this command:
 
 ```npm i```
+
 Execution takes a while. If it finished without any errors you are ready to start the frontend. The package.json includes a npm script that does that for you. Some IDE (like Intellij) support clicking on a script inside the package.json in order to start it. If IDE of your choice does not simply create the run configuration (mostly supported by a wide range of IDEs) and chose the script 'start-dev'. As a fallback you can start the frontend via command line:
 
 ```
 npm run-script start-dev
 ```
+
+This starts a small server on port 1234 that hosts the frontend application. Now you are ready to go. Open a browser and call localhost:1234, the footystats-tools frontend will show up.
 
 # Modifying Code
 Before start making changes to the code base please read the following guidelines and best practices.

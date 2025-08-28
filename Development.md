@@ -40,7 +40,7 @@ Before start making changes to the code base please read the following guideline
 
 Changing the Rest Controller means that these changes need to be made inside the frontend code (footystats-tools-frontend) as well. Building the
 backend code with maven and profile 'openapi' generated a swagger file that is used by openapi generator that creates or rebuild the frontend code.
-The build command is like this (make sure the mongodb is up and running, s. chapter Developement Environment):
+The build command is like this and start the Spring-Boot-Application (http at port 8082) and an embedded mongo database:
 
 ```mvn install -DskipTests -P openapi```
 
